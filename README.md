@@ -1,2 +1,69 @@
-# dirt-town-farmstick-controls
-Thrustmaster SimTask FarmStick (dual) control bindings, layout guide and helper scripts for Dirt Town
+# Dirt Town FarmStick controls
+
+A layout for [Dirt Town](https://store.steampowered.com/app/5275590/) on **two** Thrustmaster SimTask FarmStick joysticks: left hand drives, right hand works the attachment.
+
+[![Layout guide](guide/FarmStick-layout-guide.png)](guide/FarmStick-layout-guide.pdf)
+
+- [Printable one-page guide (PDF)](guide/FarmStick-layout-guide.pdf), [HTML source](guide/FarmStick-layout-guide.html)
+- [What each control does, and why](docs/layout.md)
+- [Stick map](docs/stick-map.md): physical control to button / axis
+- [`bindings/bindings.toml`](bindings/bindings.toml): the file to install
+
+## What you need
+
+- Two SimTask FarmStick sticks and the [Thrustmaster driver](https://support.thrustmaster.com/en/product/simtask-farmstick-en/).
+- The **right** stick as USB `044F:0416`. The **left** stick as `044F:0417`: run `joy.cpl`, open its properties and turn on Left-Handed Mode.
+- **Both LEDs white.** MODE toggles the colour. With orange, the rocker and thumbwheel bindings stop working.
+- **Steam Input off** for Dirt Town (Steam > Dirt Town > Properties > Controller).
+
+## Install
+
+`<steamid>` is the numbered folder inside `%APPDATA%\Dirt Town`.
+
+1. Close the game.
+2. Back up `%APPDATA%\Dirt Town\<steamid>\player\bindings.toml`, for example as `bindings.toml.backup`.
+3. Copy [`bindings/bindings.toml`](bindings/bindings.toml) over it.
+4. Start the game.
+
+This replaces the whole file, including any keyboard and gamepad changes you made. Importing this file through the in-game Controls screen has not been tried.
+
+The file also changes some gamepad bindings on the dozer and loader: `camera_stick` is cleared, `curl` and `lift` need LB held with the right stick (`LB + RS`), and `layout.dozer` / `layout.loader` are set to `hold LB`.
+
+## Roll back
+
+Close the game and copy your backup back over `bindings.toml`.
+
+## Wheel menus
+
+**Right button 1** picks. This is fixed by the game and is not in `bindings.toml`. Right 3 (close) and right 4 (confirm) are listed by the game but untested.
+
+## Vehicle switch (optional)
+
+For the Vehicle Switch mod (tested with 1.2.5): right 16 = next vehicle, right 15 = previous. The mod cannot read the sticks, so an [AutoHotkey v2](https://www.autohotkey.com/) script turns the two buttons into F13 and F14.
+
+1. Install AutoHotkey v2.
+2. Run [`autohotkey/farmstick-vehicle-switch.ahk`](autohotkey/farmstick-vehicle-switch.ahk). To start it with Windows, put a shortcut to it in `shell:startup`.
+3. With the game closed, back up `<Dirt Town install folder>\mod_configs\vehicle_switch.ini`, then replace its two lines with the ones in [`autohotkey/vehicle_switch.ini.snippet`](autohotkey/vehicle_switch.ini.snippet).
+
+To undo: exit the script from its tray icon, delete the shortcut and restore the ini.
+
+## Tested and not tested
+
+Tested on Dirt Town build `staging5 d92831bb5c11` (Steam build 27700264). Not every binding has been tried in game. In particular:
+
+- attachment lever
+- sideways bike lean
+- tiltrotator tilt and turn
+- **mod machines**: they bring their own control lists and ignore these bindings, so bind them on the Controls screen
+
+If an axis feels backwards, please report it.
+
+## Report a problem or propose a change
+
+Open an [issue](https://github.com/jbeck1563/dirt-town-farmstick-controls/issues) with your game build, the machine, the control and what happened. Or send a pull request that changes `bindings/bindings.toml`, says why, and notes what you tried in game.
+
+## Credits
+
+The starting bindings came from [this Steam community guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3858789288). Thank you to its author.
+
+This is a fan project, not affiliated with the makers of Dirt Town or with Thrustmaster.

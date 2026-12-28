@@ -1,0 +1,1571 @@
+{
+ "approved": "2026-12-27",
+ "installed": true,
+ "light": "white on both sticks",
+ "direction_rule": "Push or roll forward = forward, out, away; main stick back = raise; right = right; clockwise = right; rocker toward you = toward you",
+ "actions": {
+  "machines.drive": {
+   "label": "Drive",
+   "category": "drive",
+   "stick": "-left y",
+   "stick_alt": "",
+   "was": "-left y",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Forward is the stick's minus side, so push = forward needs it"
+  },
+  "loader.drive": {
+   "label": "Drive",
+   "category": "drive",
+   "stick": "-left y",
+   "stick_alt": "",
+   "was": "-left y",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Forward is the stick's minus side, so push = forward needs it"
+  },
+  "mounts.drive": {
+   "label": "Drive",
+   "category": "drive",
+   "stick": "-left y",
+   "stick_alt": "",
+   "was": "-left y",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Forward is the stick's minus side, so push = forward needs it"
+  },
+  "dozer.throttle": {
+   "label": "Drive",
+   "category": "drive",
+   "stick": "-left y",
+   "stick_alt": "",
+   "was": "-left y",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Forward is the stick's minus side, so push = forward needs it"
+  },
+  "machines.steer": {
+   "label": "Steer",
+   "category": "drive",
+   "stick": "-left x",
+   "stick_alt": "",
+   "was": "-left x",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "The game counts left as plus here and the stick counts right, so left = left needs it"
+  },
+  "dozer.steer": {
+   "label": "Steer",
+   "category": "drive",
+   "stick": "left x",
+   "stick_alt": "",
+   "was": "left x",
+   "was_alt": "",
+   "changed": false
+  },
+  "excavator.travel": {
+   "label": "Travel",
+   "category": "drive",
+   "stick": "-left axis 5",
+   "stick_alt": "",
+   "was": "-right axis 5",
+   "was_alt": "",
+   "changed": true,
+   "minus_because": "Forward is the stick's minus side, so push = forward needs it"
+  },
+  "excavator.travel_steer": {
+   "label": "Travel steer",
+   "category": "drive",
+   "stick": "left axis 4",
+   "stick_alt": "",
+   "was": "right axis 4",
+   "was_alt": "",
+   "changed": true
+  },
+  "excavator.track_left": {
+   "label": "Left track",
+   "category": "drive",
+   "stick": "-left axis 7",
+   "stick_alt": "",
+   "was": "-left axis 7",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Forward is the stick's minus side, so push = forward needs it"
+  },
+  "excavator.track_right": {
+   "label": "Right track",
+   "category": "drive",
+   "stick": "-right axis 8",
+   "stick_alt": "",
+   "was": "-right axis 8",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Forward is the stick's minus side, so push = forward needs it"
+  },
+  "machines.brake": {
+   "label": "Brake / handbrake",
+   "category": "drive",
+   "stick": "left button 31",
+   "stick_alt": "",
+   "was": "left button 23",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.range": {
+   "label": "Speed range menu",
+   "category": "drive",
+   "stick": "left button 23",
+   "stick_alt": "",
+   "was": "right button 14",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.range1": {
+   "label": "Speed range 1",
+   "category": "drive",
+   "stick": "left button 1",
+   "stick_alt": "",
+   "was": "left button 1",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.range2": {
+   "label": "Speed range 2",
+   "category": "drive",
+   "stick": "left button 3",
+   "stick_alt": "",
+   "was": "left button 3",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.range3": {
+   "label": "Speed range 3",
+   "category": "drive",
+   "stick": "left button 5",
+   "stick_alt": "",
+   "was": "left button 5",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.range4": {
+   "label": "Speed range 4",
+   "category": "drive",
+   "stick": "left button 2",
+   "stick_alt": "",
+   "was": "left button 2",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.range5": {
+   "label": "Speed range 5",
+   "category": "drive",
+   "stick": "left button 4",
+   "stick_alt": "",
+   "was": "left button 4",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.range6": {
+   "label": "Speed range 6",
+   "category": "drive",
+   "stick": "left button 6",
+   "stick_alt": "",
+   "was": "left button 6",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.range7": {
+   "label": "Speed range 7",
+   "category": "drive",
+   "stick": "left button 7",
+   "stick_alt": "",
+   "was": "left button 7",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.range8": {
+   "label": "Speed range 8",
+   "category": "drive",
+   "stick": "left button 9",
+   "stick_alt": "",
+   "was": "left button 9",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.range9": {
+   "label": "Speed range 9",
+   "category": "drive",
+   "stick": "left button 11",
+   "stick_alt": "",
+   "was": "left button 11",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.lift": {
+   "label": "Lift",
+   "category": "work",
+   "stick": "right y",
+   "stick_alt": "",
+   "was": "right y",
+   "was_alt": "",
+   "changed": false
+  },
+  "loader.lift": {
+   "label": "Arm lift",
+   "category": "work",
+   "stick": "right y",
+   "stick_alt": "",
+   "was": "right y",
+   "was_alt": "",
+   "changed": false
+  },
+  "dozer.lift": {
+   "label": "Blade lift",
+   "category": "work",
+   "stick": "right y",
+   "stick_alt": "",
+   "was": "right y",
+   "was_alt": "",
+   "changed": false
+  },
+  "excavator.lift": {
+   "label": "Boom",
+   "category": "work",
+   "stick": "right y",
+   "stick_alt": "",
+   "was": "right y",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.curl": {
+   "label": "Slide / tilt",
+   "category": "work",
+   "stick": "-right x",
+   "stick_alt": "",
+   "was": "right x",
+   "was_alt": "",
+   "changed": true,
+   "minus_because": "Same sign as the other buckets, and the game's own default"
+  },
+  "loader.curl": {
+   "label": "Bucket",
+   "category": "work",
+   "stick": "-right x",
+   "stick_alt": "",
+   "was": "-right x",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "The game counts curl as plus; it makes left = curl, as on a real loader"
+  },
+  "dozer.curl": {
+   "label": "Blade tilt",
+   "category": "work",
+   "stick": "-right x",
+   "stick_alt": "",
+   "was": "-right x",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "The game counts left as plus here and the stick counts right, so left = left needs it"
+  },
+  "excavator.curl": {
+   "label": "Bucket",
+   "category": "work",
+   "stick": "-right x",
+   "stick_alt": "",
+   "was": "-right x",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "The game counts curl as plus; it makes left = curl, as on a real excavator"
+  },
+  "excavator.stick": {
+   "label": "Arm (dipper)",
+   "category": "work",
+   "stick": "-left y",
+   "stick_alt": "",
+   "was": "-left y",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Forward is the stick's minus side; it makes push = arm out, pull = arm in"
+  },
+  "excavator.slew": {
+   "label": "Swing",
+   "category": "work",
+   "stick": "left x",
+   "stick_alt": "",
+   "was": "left x",
+   "was_alt": "",
+   "changed": false
+  },
+  "dozer.blade_angle": {
+   "label": "Blade angle",
+   "category": "work",
+   "stick": "right axis 8",
+   "stick_alt": "",
+   "was": "-right axis 8",
+   "was_alt": "",
+   "changed": true
+  },
+  "dozer.blade_pitch": {
+   "label": "Blade pitch",
+   "category": "work",
+   "stick": "right axis 7",
+   "stick_alt": "",
+   "was": "right axis 7",
+   "was_alt": "",
+   "changed": false
+  },
+  "excavator.thumb": {
+   "label": "Thumb / breaker",
+   "category": "work",
+   "stick": "-right axis 7",
+   "stick_alt": "",
+   "was": "-right axis 7",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Up is the rocker's minus side; it makes push up = grip, the game's own \"push to close\""
+  },
+  "excavator.gripper": {
+   "label": "Gripper",
+   "category": "work",
+   "stick": "-right axis 7",
+   "stick_alt": "",
+   "was": "-right axis 7",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Up is the rocker's minus side; it makes push up = close"
+  },
+  "excavator.rotator_tilt": {
+   "label": "Tiltrotator tilt",
+   "category": "work",
+   "stick": "right axis 3",
+   "stick_alt": "",
+   "was": "-right axis 3",
+   "was_alt": "",
+   "changed": true
+  },
+  "excavator.rotator_turn": {
+   "label": "Tiltrotator turn",
+   "category": "work",
+   "stick": "left axis 3",
+   "stick_alt": "",
+   "was": "-left axis 3",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.slew": {
+   "label": "Attachment lever",
+   "category": "work",
+   "stick": "-right axis 8",
+   "stick_alt": "",
+   "was": "-right axis 6",
+   "was_alt": "",
+   "changed": true,
+   "minus_because": "Matches the game's own gamepad, where d-pad up is the plus side"
+  },
+  "machines.outlet": {
+   "label": "Rear hydraulics",
+   "category": "work",
+   "stick": "-left axis 7",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true,
+   "minus_because": "Up is the rocker's minus side; it makes up = raise"
+  },
+  "machines.outlets": {
+   "label": "Rear hyd. fully up / down",
+   "category": "work",
+   "stick": "left button 10",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "loader.float": {
+   "label": "Float",
+   "category": "work",
+   "stick": "right button 31",
+   "stick_alt": "",
+   "was": "right button 31",
+   "was_alt": "",
+   "changed": false
+  },
+  "dozer.float": {
+   "label": "Float",
+   "category": "work",
+   "stick": "right button 31",
+   "stick_alt": "",
+   "was": "right button 31",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.float": {
+   "label": "Vibration",
+   "category": "work",
+   "stick": "right button 31",
+   "stick_alt": "",
+   "was": "right button 31",
+   "was_alt": "",
+   "changed": false
+  },
+  "feeder.float": {
+   "label": "Belts",
+   "category": "work",
+   "stick": "right button 31",
+   "stick_alt": "",
+   "was": "right button 31",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.lean": {
+   "label": "Lean",
+   "category": "drive",
+   "stick": "right y",
+   "stick_alt": "",
+   "was": "left button 1 lean back / right button 1 lean forward",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.lean_side": {
+   "label": "Lean sideways",
+   "category": "drive",
+   "stick": "right x",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.hold_grade": {
+   "label": "Hold grade",
+   "category": "grade",
+   "stick": "right button 19",
+   "stick_alt": "",
+   "was": "left button 31",
+   "was_alt": "",
+   "changed": true
+  },
+  "excavator.hold_grade_held": {
+   "label": "Hold grade while held",
+   "category": "grade",
+   "stick": "right button 31",
+   "stick_alt": "",
+   "was": "right button 31",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.hold_lock": {
+   "label": "Tilt lock",
+   "category": "grade",
+   "stick": "right button 24",
+   "stick_alt": "",
+   "was": "right button 19",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.hold_offset": {
+   "label": "Hold offset menu",
+   "category": "grade",
+   "stick": "right button 23",
+   "stick_alt": "",
+   "was": "right button 24",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.hold_area": {
+   "label": "Grade group wheel",
+   "category": "grade",
+   "stick": "right button 20",
+   "stick_alt": "",
+   "was": "right button 20",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.hold_raise": {
+   "label": "Hold offset up",
+   "category": "grade",
+   "stick": "right button 21",
+   "stick_alt": "",
+   "was": "right button 23",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.hold_lower": {
+   "label": "Hold offset down",
+   "category": "grade",
+   "stick": "right button 22",
+   "stick_alt": "",
+   "was": "right button 22",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.grid": {
+   "label": "Grade grid",
+   "category": "grade",
+   "stick": "right button 14",
+   "stick_alt": "",
+   "was": "right button 21",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.attachment": {
+   "label": "Hitch",
+   "category": "hitch",
+   "stick": "left button 20",
+   "stick_alt": "",
+   "was": "left button 20",
+   "was_alt": "",
+   "changed": false
+  },
+  "dozer.attachment": {
+   "label": "Hitch",
+   "category": "hitch",
+   "stick": "left button 20",
+   "stick_alt": "",
+   "was": "left button 20",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.switch_attachment": {
+   "label": "Switch attachment",
+   "category": "hitch",
+   "stick": "left button 19",
+   "stick_alt": "",
+   "was": "left button 19",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.implement_lock": {
+   "label": "Attachment lock",
+   "category": "hitch",
+   "stick": "left button 21",
+   "stick_alt": "",
+   "was": "left button 21",
+   "was_alt": "",
+   "changed": false
+  },
+  "excavator.detach_rotator": {
+   "label": "Detach tiltrotator",
+   "category": "hitch",
+   "stick": "left button 20",
+   "stick_alt": "",
+   "was": "left button 20",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.arm_lock": {
+   "label": "Arm lock (hooklift)",
+   "category": "hitch",
+   "stick": "left button 12",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.tailgate_lock": {
+   "label": "Tailgate lock",
+   "category": "hitch",
+   "stick": "left button 8",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.lift_axle": {
+   "label": "Lift axle",
+   "category": "hitch",
+   "stick": "left button 18",
+   "stick_alt": "",
+   "was": "left button 18",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.winch": {
+   "label": "Winch",
+   "category": "hitch",
+   "stick": "left axis 8",
+   "stick_alt": "",
+   "was": "-left axis 8",
+   "was_alt": "",
+   "changed": true
+  },
+  "machines.horn": {
+   "label": "Horn",
+   "category": "drive",
+   "stick": "left button 22",
+   "stick_alt": "",
+   "was": "left button 22",
+   "was_alt": "",
+   "changed": false
+  },
+  "dozer.horn": {
+   "label": "Horn",
+   "category": "drive",
+   "stick": "left button 22",
+   "stick_alt": "",
+   "was": "left button 22",
+   "was_alt": "",
+   "changed": false
+  },
+  "excavator.horn": {
+   "label": "Horn",
+   "category": "drive",
+   "stick": "left button 22",
+   "stick_alt": "",
+   "was": "left button 22",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.warning_light": {
+   "label": "Warning light",
+   "category": "drive",
+   "stick": "left button 24",
+   "stick_alt": "",
+   "was": "left button 24",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.orbit": {
+   "label": "Camera",
+   "category": "view",
+   "stick": "right axes 4 + 5",
+   "stick_alt": "",
+   "was": "left axes 4 + 5",
+   "was_alt": "",
+   "changed": true
+  },
+  "loader.orbit": {
+   "label": "Camera",
+   "category": "view",
+   "stick": "right axes 4 + 5",
+   "stick_alt": "",
+   "was": "left axes 4 + 5",
+   "was_alt": "",
+   "changed": true
+  },
+  "dozer.orbit": {
+   "label": "Camera",
+   "category": "view",
+   "stick": "right axes 4 + 5",
+   "stick_alt": "",
+   "was": "left axes 4 + 5",
+   "was_alt": "",
+   "changed": true
+  },
+  "excavator.orbit": {
+   "label": "Camera",
+   "category": "view",
+   "stick": "right axes 4 + 5",
+   "stick_alt": "",
+   "was": "left axes 4 + 5",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.look": {
+   "label": "Look",
+   "category": "view",
+   "stick": "right axes 4 + 5",
+   "stick_alt": "right axes 1 + 2",
+   "was": "left axes 4 + 5",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.camera": {
+   "label": "Change view",
+   "category": "view",
+   "stick": "right button 26",
+   "stick_alt": "",
+   "was": "right button 26",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.camera_behind": {
+   "label": "Look behind / centre",
+   "category": "view",
+   "stick": "left button 26",
+   "stick_alt": "",
+   "was": "left button 26",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.menu": {
+   "label": "Esc menu",
+   "category": "menu",
+   "stick": "left button 17",
+   "stick_alt": "",
+   "was": "left button 17",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.wheel": {
+   "label": "Action wheel",
+   "category": "menu",
+   "stick": "right button 25",
+   "stick_alt": "",
+   "was": "right button 16",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.minimap": {
+   "label": "Minimap zoom",
+   "category": "menu",
+   "stick": "left button 13",
+   "stick_alt": "",
+   "was": "left button 13",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.jobs": {
+   "label": "Show jobs",
+   "category": "menu",
+   "stick": "left button 15",
+   "stick_alt": "",
+   "was": "left button 15",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.hud": {
+   "label": "Show HUD",
+   "category": "menu",
+   "stick": "left button 14",
+   "stick_alt": "",
+   "was": "left button 14",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.controls_card": {
+   "label": "Controls card",
+   "category": "menu",
+   "stick": "left button 16",
+   "stick_alt": "",
+   "was": "left button 16",
+   "was_alt": "",
+   "changed": false
+  },
+  "machines.respawn": {
+   "label": "Respawn",
+   "category": "menu",
+   "stick": "right button 17",
+   "stick_alt": "",
+   "was": "right button 17",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.respawn": {
+   "label": "Respawn",
+   "category": "menu",
+   "stick": "right button 17",
+   "stick_alt": "",
+   "was": "right button 17",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.walk_fwd": {
+   "label": "Walk",
+   "category": "drive",
+   "stick": "-left y",
+   "stick_alt": "",
+   "was": "-left y",
+   "was_alt": "",
+   "changed": false,
+   "minus_because": "Forward is the stick's minus side, so push = forward needs it"
+  },
+  "player.walk_side": {
+   "label": "Strafe",
+   "category": "drive",
+   "stick": "left x",
+   "stick_alt": "",
+   "was": "left x",
+   "was_alt": "",
+   "changed": false
+  },
+  "player.jump": {
+   "label": "Jump",
+   "category": "drive",
+   "stick": "left button 31",
+   "stick_alt": "",
+   "was": "left button 6",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.use": {
+   "label": "Use / get in / get out",
+   "category": "hand",
+   "stick": "left button 25",
+   "stick_alt": "",
+   "was": "right button 6",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.use_next": {
+   "label": "Next nearby action",
+   "category": "hand",
+   "stick": "left button 19",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.tool": {
+   "label": "Use tool in hand",
+   "category": "hand",
+   "stick": "right button 31",
+   "stick_alt": "",
+   "was": "right button 3",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt": {
+   "label": "Tool belt menu",
+   "category": "hand",
+   "stick": "right button 23",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_cycle": {
+   "label": "Step tool belt",
+   "category": "hand",
+   "stick": "right axis 6",
+   "stick_alt": "",
+   "was": "right button 1 next / left button 1 previous",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_swap": {
+   "label": "Swap tool / colour / group",
+   "category": "hand",
+   "stick": "right button 20",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.mark_height": {
+   "label": "Grade stick height",
+   "category": "grade",
+   "stick": "right button 21 / right button 22",
+   "stick_alt": "",
+   "was": "left hat up / left hat down",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.stick_mode": {
+   "label": "Grade stick road / pad",
+   "category": "grade",
+   "stick": "right axis 7",
+   "stick_alt": "",
+   "was": "left hat left / left hat right",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.chain_stow": {
+   "label": "Put chain away",
+   "category": "hitch",
+   "stick": "left button 20",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.summon": {
+   "label": "Call the bike",
+   "category": "drive",
+   "stick": "left button 22",
+   "stick_alt": "",
+   "was": "right button 4",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.jack": {
+   "label": "Trailer jack",
+   "category": "hitch",
+   "stick": "left axis 8",
+   "stick_alt": "",
+   "was": "right button 2 leg down / left button 2 leg up",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.detonate": {
+   "label": "Fire the charges",
+   "category": "hand",
+   "stick": "right button 18",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_none": {
+   "label": "No tool",
+   "category": "hand",
+   "stick": "right button 24",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_chain": {
+   "label": "Tow chain",
+   "category": "hand",
+   "stick": "right button 7",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_drill": {
+   "label": "Drill",
+   "category": "hand",
+   "stick": "right button 9",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_dynamite": {
+   "label": "Dynamite",
+   "category": "hand",
+   "stick": "right button 11",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_sticks": {
+   "label": "Take grade sticks",
+   "category": "grade",
+   "stick": "right button 19",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_spray": {
+   "label": "Spray can",
+   "category": "hand",
+   "stick": "right button 8",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_flags": {
+   "label": "Track flags",
+   "category": "hand",
+   "stick": "right button 10",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_camera": {
+   "label": "Camera (photos)",
+   "category": "hand",
+   "stick": "right button 12",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_anchor": {
+   "label": "Rock anchor",
+   "category": "hand",
+   "stick": "right button 5",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.belt_detonator": {
+   "label": "Detonator remote",
+   "category": "hand",
+   "stick": "right button 6",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": true
+  },
+  "player.ask_yes": {
+   "label": "Answer: let it go",
+   "category": "menu",
+   "stick": "",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": false,
+   "left_off_because": "Multiplayer only; keyboard ;"
+  },
+  "player.ask_no": {
+   "label": "Answer: keep it",
+   "category": "menu",
+   "stick": "",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": false,
+   "left_off_because": "Multiplayer only; keyboard '"
+  },
+  "machines.direction": {
+   "label": "Forward / reverse selector",
+   "category": "drive",
+   "stick": "",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": false,
+   "left_off_because": "Only works with the game's Direction selector on"
+  },
+  "loader.camera_stick": {
+   "label": "Loader camera stick",
+   "category": "view",
+   "stick": "",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": false,
+   "left_off_because": "Gamepad only"
+  },
+  "dozer.camera_stick": {
+   "label": "Dozer camera stick",
+   "category": "view",
+   "stick": "",
+   "stick_alt": "",
+   "was": "",
+   "was_alt": "",
+   "changed": false,
+   "left_off_because": "Gamepad only"
+  }
+ },
+ "machines": {
+  "foot": {
+   "name": "On foot",
+   "actions": [
+    "player.grid",
+    "player.look",
+    "player.camera",
+    "player.camera_behind",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.respawn",
+    "player.walk_fwd",
+    "player.walk_side",
+    "player.jump",
+    "player.use",
+    "player.use_next",
+    "player.tool",
+    "player.belt",
+    "player.belt_cycle",
+    "player.belt_swap",
+    "player.mark_height",
+    "player.stick_mode",
+    "player.chain_stow",
+    "player.summon",
+    "player.jack",
+    "player.detonate",
+    "player.belt_none",
+    "player.belt_chain",
+    "player.belt_drill",
+    "player.belt_dynamite",
+    "player.belt_sticks",
+    "player.belt_spray",
+    "player.belt_flags",
+    "player.belt_camera",
+    "player.belt_anchor",
+    "player.belt_detonator"
+   ]
+  },
+  "dozer": {
+   "name": "Dozer",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.hold_grade",
+    "machines.hold_lock",
+    "machines.hold_offset",
+    "machines.hold_area",
+    "machines.hold_raise",
+    "machines.hold_lower",
+    "machines.outlet",
+    "machines.outlets",
+    "machines.tailgate_lock",
+    "dozer.throttle",
+    "dozer.steer",
+    "dozer.lift",
+    "dozer.curl",
+    "dozer.blade_angle",
+    "dozer.blade_pitch",
+    "dozer.float",
+    "dozer.attachment",
+    "dozer.horn",
+    "dozer.orbit"
+   ]
+  },
+  "loader": {
+   "name": "Loader",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.hold_grade",
+    "machines.hold_lock",
+    "machines.hold_offset",
+    "machines.hold_area",
+    "machines.hold_raise",
+    "machines.hold_lower",
+    "loader.drive",
+    "machines.steer",
+    "loader.lift",
+    "loader.curl",
+    "loader.float",
+    "loader.orbit",
+    "machines.horn",
+    "machines.slew",
+    "machines.attachment",
+    "machines.switch_attachment",
+    "machines.implement_lock"
+   ]
+  },
+  "excavator": {
+   "name": "Excavator",
+   "actions": [
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.hold_grade",
+    "machines.hold_lock",
+    "machines.hold_offset",
+    "machines.hold_area",
+    "machines.hold_raise",
+    "machines.hold_lower",
+    "excavator.curl",
+    "excavator.detach_rotator",
+    "excavator.gripper",
+    "excavator.hold_grade_held",
+    "excavator.horn",
+    "excavator.lift",
+    "excavator.orbit",
+    "excavator.rotator_tilt",
+    "excavator.rotator_turn",
+    "excavator.slew",
+    "excavator.stick",
+    "excavator.thumb",
+    "excavator.track_left",
+    "excavator.track_right",
+    "excavator.travel",
+    "excavator.travel_steer",
+    "machines.switch_attachment",
+    "machines.implement_lock"
+   ]
+  },
+  "hauler": {
+   "name": "Hauler",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.orbit",
+    "machines.horn",
+    "machines.steer",
+    "machines.drive",
+    "machines.lift",
+    "machines.attachment"
+   ]
+  },
+  "truck": {
+   "name": "Pickup truck",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.orbit",
+    "machines.horn",
+    "machines.steer",
+    "machines.outlet",
+    "machines.outlets",
+    "machines.drive",
+    "machines.lift",
+    "machines.slew",
+    "machines.attachment",
+    "machines.implement_lock",
+    "machines.tailgate_lock",
+    "machines.winch"
+   ]
+  },
+  "hooklift": {
+   "name": "Hooklift truck",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.orbit",
+    "machines.horn",
+    "machines.steer",
+    "machines.outlet",
+    "machines.outlets",
+    "machines.drive",
+    "machines.lift",
+    "machines.curl",
+    "machines.attachment",
+    "machines.arm_lock",
+    "machines.tailgate_lock",
+    "machines.lift_axle"
+   ]
+  },
+  "roller": {
+   "name": "Roller",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.orbit",
+    "machines.horn",
+    "machines.steer",
+    "machines.drive",
+    "machines.float"
+   ]
+  },
+  "feeder": {
+   "name": "Track feeder",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.orbit",
+    "machines.horn",
+    "machines.steer",
+    "machines.drive",
+    "machines.lift",
+    "machines.curl",
+    "feeder.float"
+   ]
+  },
+  "carrier": {
+   "name": "Tracked carrier",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "machines.warning_light",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.orbit",
+    "machines.horn",
+    "machines.steer",
+    "machines.outlet",
+    "machines.outlets",
+    "machines.drive",
+    "machines.attachment"
+   ]
+  },
+  "bike": {
+   "name": "Dirt bike / snowmobile",
+   "actions": [
+    "machines.brake",
+    "machines.range",
+    "machines.range1",
+    "machines.range2",
+    "machines.range3",
+    "machines.range4",
+    "machines.range5",
+    "machines.range6",
+    "machines.range7",
+    "machines.range8",
+    "machines.range9",
+    "machines.respawn",
+    "player.menu",
+    "player.wheel",
+    "player.minimap",
+    "player.jobs",
+    "player.hud",
+    "player.controls_card",
+    "player.grid",
+    "player.camera",
+    "player.camera_behind",
+    "player.use",
+    "machines.orbit",
+    "machines.horn",
+    "machines.steer",
+    "mounts.drive",
+    "machines.lean",
+    "machines.lean_side"
+   ]
+  }
+ },
+ "fixed_right_buttons": {
+  "1": {
+   "job": "Wheel pick",
+   "status": "confirmed in game"
+  },
+  "3": {
+   "job": "Close / cancel",
+   "status": "unconfirmed"
+  },
+  "4": {
+   "job": "2nd pick / confirm",
+   "status": "unconfirmed"
+  }
+ },
+ "outside_the_game": {
+  "vehicle_switch mod": {
+   "status": "handled by autohotkey/farmstick-vehicle-switch.ahk",
+   "next": "right button 16",
+   "previous": "right button 15",
+   "suggested_keys": {
+    "next": "F13",
+    "previous": "F14"
+   }
+  }
+ },
+ "grader_mod_sketch": {
+  "status": "proposed",
+  "installed": false,
+  "tested": false,
+  "bindings": [
+   {
+    "control": "Drive",
+    "stick": "-left y"
+   },
+   {
+    "control": "Steer",
+    "stick": "-left x"
+   },
+   {
+    "control": "Parking brake",
+    "stick": "left button 31"
+   },
+   {
+    "control": "Frame articulation",
+    "stick": "-left axis 3"
+   },
+   {
+    "control": "Horn",
+    "stick": "left button 22"
+   },
+   {
+    "control": "Both blade lifts",
+    "stick": "right y"
+   },
+   {
+    "control": "Blade sideshift",
+    "stick": "-right x"
+   },
+   {
+    "control": "Circle rotation",
+    "stick": "-right axis 3"
+   },
+   {
+    "control": "Left blade lift",
+    "stick": "-left axis 7"
+   },
+   {
+    "control": "Right blade lift",
+    "stick": "-right axis 8"
+   },
+   {
+    "control": "Blade tip",
+    "stick": "-left axis 5"
+   },
+   {
+    "control": "Circle centreshift",
+    "stick": "left axis 4"
+   },
+   {
+    "control": "Rear ripper",
+    "stick": "-left axis 8"
+   },
+   {
+    "control": "Blade float",
+    "stick": "right button 31"
+   },
+   {
+    "control": "Straighten the blade",
+    "stick": "left button 19"
+   },
+   {
+    "control": "Attachment lock",
+    "stick": "left button 21"
+   }
+  ]
+ }
+}
