@@ -1497,70 +1497,75 @@
    }
   }
  },
- "grader_mod_sketch": [
-  {
-   "control": "Drive",
-   "stick": "-left y"
-  },
-  {
-   "control": "Steer",
-   "stick": "-left x"
-  },
-  {
-   "control": "Parking brake",
-   "stick": "left button 31"
-  },
-  {
-   "control": "Frame articulation",
-   "stick": "-left axis 3"
-  },
-  {
-   "control": "Horn",
-   "stick": "left button 22"
-  },
-  {
-   "control": "Both blade lifts",
-   "stick": "right y"
-  },
-  {
-   "control": "Blade sideshift",
-   "stick": "-right x"
-  },
-  {
-   "control": "Circle rotation",
-   "stick": "-right axis 3"
-  },
-  {
-   "control": "Left blade lift",
-   "stick": "-left axis 7"
-  },
-  {
-   "control": "Right blade lift",
-   "stick": "-right axis 8"
-  },
-  {
-   "control": "Blade tip",
-   "stick": "-left axis 5"
-  },
-  {
-   "control": "Circle centreshift",
-   "stick": "left axis 4"
-  },
-  {
-   "control": "Rear ripper",
-   "stick": "-left axis 8"
-  },
-  {
-   "control": "Blade float",
-   "stick": "right button 31"
-  },
-  {
-   "control": "Straighten the blade",
-   "stick": "left button 19"
-  },
-  {
-   "control": "Attachment lock",
-   "stick": "left button 21"
-  }
- ]
+ "grader_mod_sketch": {
+  "status": "proposed",
+  "installed": false,
+  "tested": false,
+  "bindings": [
+   {
+    "control": "Drive",
+    "stick": "-left y"
+   },
+   {
+    "control": "Steer",
+    "stick": "-left x"
+   },
+   {
+    "control": "Parking brake",
+    "stick": "left button 31"
+   },
+   {
+    "control": "Frame articulation",
+    "stick": "-left axis 3"
+   },
+   {
+    "control": "Horn",
+    "stick": "left button 22"
+   },
+   {
+    "control": "Both blade lifts",
+    "stick": "right y"
+   },
+   {
+    "control": "Blade sideshift",
+    "stick": "-right x"
+   },
+   {
+    "control": "Circle rotation",
+    "stick": "-right axis 3"
+   },
+   {
+    "control": "Left blade lift",
+    "stick": "-left axis 7"
+   },
+   {
+    "control": "Right blade lift",
+    "stick": "-right axis 8"
+   },
+   {
+    "control": "Blade tip",
+    "stick": "-left axis 5"
+   },
+   {
+    "control": "Circle centreshift",
+    "stick": "left axis 4"
+   },
+   {
+    "control": "Rear ripper",
+    "stick": "-left axis 8"
+   },
+   {
+    "control": "Blade float",
+    "stick": "right button 31"
+   },
+   {
+    "control": "Straighten the blade",
+    "stick": "left button 19"
+   },
+   {
+    "control": "Attachment lock",
+    "stick": "left button 21"
+   }
+  ]
+ }
 }

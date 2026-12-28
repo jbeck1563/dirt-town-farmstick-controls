@@ -27,6 +27,8 @@ A layout for [Dirt Town](https://store.steampowered.com/app/5275590/) on **two**
 
 This replaces the whole file, including any keyboard and gamepad changes you made. Importing this file through the in-game Controls screen has not been tried.
 
+The file also changes some gamepad bindings on the dozer and loader: `camera_stick` is cleared, `curl` and `lift` need LB held with the right stick (`LB + RS`), and `layout.dozer` / `layout.loader` are set to `hold LB`.
+
 ## Roll back
 
 Close the game and copy your backup back over `bindings.toml`.
@@ -64,4 +66,4 @@ Open an [issue](https://github.com/jbeck1563/dirt-town-farmstick-controls/issues
 
 The starting bindings came from [this Steam community guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3858789288). Thank you to its author.
 
-This is a fan project, not affiliated with the makers of Dirt Town or with Thrustmaster. [MIT license](LICENSE).
+This is a fan project, not affiliated with the makers of Dirt Town or with Thrustmaster.

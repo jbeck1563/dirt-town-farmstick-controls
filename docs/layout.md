@@ -3,6 +3,8 @@
 What each control does on each machine, then why it is there. Source data: [`layout/layout.json`](../layout/layout.json).
 "(forward: …, back: …)" says which end of an axis does what.
 
+`grader_mod_sketch` in that file is a proposal for a mod grader: **not installed and untested**.
+
 ## By machine
 
 ### On foot
