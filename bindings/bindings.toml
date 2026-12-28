@@ -1,0 +1,407 @@
+version = 12
+
+[dozer.attachment]
+stick = 'left button 20'
+stick_alt = ''
+
+[dozer.blade_angle]
+stick = 'right axis 8'
+stick_alt = ''
+
+[dozer.blade_pitch]
+stick = 'right axis 7'
+stick_alt = ''
+
+[dozer.camera_stick]
+pad = ''
+pad_alt = ''
+
+[dozer.curl]
+pad = 'LB + -RS x'
+pad_alt = ''
+
+[dozer.float]
+stick = 'right button 31'
+stick_alt = ''
+
+[dozer.horn]
+stick = 'left button 22'
+stick_alt = ''
+
+[dozer.lift]
+pad = 'LB + RS y'
+pad_alt = ''
+
+[dozer.orbit]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[excavator.detach_rotator]
+stick = 'left button 20'
+stick_alt = ''
+
+[excavator.gripper]
+stick = '-right axis 7'
+stick_alt = ''
+
+[excavator.hold_grade_held]
+stick = 'right button 31'
+stick_alt = ''
+
+[excavator.horn]
+stick = 'left button 22'
+stick_alt = ''
+
+[excavator.orbit]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[excavator.rotator_tilt]
+stick = 'right axis 3'
+stick_alt = ''
+
+[excavator.rotator_turn]
+stick = 'left axis 3'
+stick_alt = ''
+
+[excavator.thumb]
+stick = '-right axis 7'
+stick_alt = ''
+
+[excavator.track_left]
+stick = '-left axis 7'
+stick_alt = ''
+
+[excavator.track_right]
+stick = '-right axis 8'
+stick_alt = ''
+
+[excavator.travel]
+stick = '-left axis 5'
+stick_alt = ''
+
+[excavator.travel_steer]
+stick = 'left axis 4'
+stick_alt = ''
+
+[feeder.float]
+stick = 'right button 31'
+stick_alt = ''
+
+[layout.dozer]
+pad = 'hold LB'
+
+[layout.loader]
+pad = 'hold LB'
+
+[loader.camera_stick]
+pad = ''
+pad_alt = ''
+
+[loader.curl]
+pad = 'LB + -RS x'
+pad_alt = ''
+
+[loader.drive]
+stick = '-left y'
+stick_alt = ''
+
+[loader.float]
+stick = 'right button 31'
+stick_alt = ''
+
+[loader.lift]
+pad = 'LB + RS y'
+pad_alt = ''
+
+[loader.orbit]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[machines.arm_lock]
+stick = 'left button 12'
+stick_alt = ''
+
+[machines.attachment]
+stick = 'left button 20'
+stick_alt = ''
+
+[machines.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[machines.curl]
+stick = '-right x'
+stick_alt = ''
+
+[machines.drive]
+stick = '-left y'
+stick_alt = ''
+
+[machines.float]
+stick = 'right button 31'
+stick_alt = ''
+
+[machines.hold_area]
+stick = 'right button 20'
+stick_alt = ''
+
+[machines.hold_grade]
+stick = 'right button 19'
+stick_alt = ''
+
+[machines.hold_lock]
+stick = 'right button 24'
+stick_alt = ''
+
+[machines.hold_lower]
+stick = 'right button 22'
+stick_alt = ''
+
+[machines.hold_offset]
+stick = 'right button 23'
+stick_alt = ''
+
+[machines.hold_raise]
+stick = 'right button 21'
+stick_alt = ''
+
+[machines.horn]
+stick = 'left button 22'
+stick_alt = ''
+
+[machines.implement_lock]
+stick = 'left button 21'
+stick_alt = ''
+
+[machines.lean]
+stick = 'right y'
+stick_alt = ''
+
+[machines.lean_side]
+stick = 'right x'
+stick_alt = ''
+
+[machines.lift_axle]
+stick = 'left button 18'
+stick_alt = ''
+
+[machines.orbit]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[machines.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[machines.outlets]
+stick = 'left button 10'
+stick_alt = ''
+
+[machines.range]
+stick = 'left button 23'
+stick_alt = ''
+
+[machines.range1]
+stick = 'left button 1'
+stick_alt = ''
+
+[machines.range2]
+stick = 'left button 3'
+stick_alt = ''
+
+[machines.range3]
+stick = 'left button 5'
+stick_alt = ''
+
+[machines.range4]
+stick = 'left button 2'
+stick_alt = ''
+
+[machines.range5]
+stick = 'left button 4'
+stick_alt = ''
+
+[machines.range6]
+stick = 'left button 6'
+stick_alt = ''
+
+[machines.range7]
+stick = 'left button 7'
+stick_alt = ''
+
+[machines.range8]
+stick = 'left button 9'
+stick_alt = ''
+
+[machines.range9]
+stick = 'left button 11'
+stick_alt = ''
+
+[machines.respawn]
+stick = 'right button 17'
+stick_alt = ''
+
+[machines.slew]
+stick = '-right axis 8'
+stick_alt = ''
+
+[machines.steer]
+stick = '-left x'
+stick_alt = ''
+
+[machines.switch_attachment]
+stick = 'left button 19'
+stick_alt = ''
+
+[machines.tailgate_lock]
+stick = 'left button 8'
+stick_alt = ''
+
+[machines.warning_light]
+stick = 'left button 24'
+stick_alt = ''
+
+[machines.winch]
+stick = 'left axis 8'
+stick_alt = ''
+
+[mounts.drive]
+stick = '-left y'
+stick_alt = ''
+
+[player.belt]
+stick = 'right button 23'
+stick_alt = ''
+
+[player.belt_anchor]
+stick = 'right button 5'
+stick_alt = ''
+
+[player.belt_camera]
+stick = 'right button 12'
+stick_alt = ''
+
+[player.belt_chain]
+stick = 'right button 7'
+stick_alt = ''
+
+[player.belt_cycle]
+stick = 'right axis 6'
+stick_alt = ''
+
+[player.belt_detonator]
+stick = 'right button 6'
+stick_alt = ''
+
+[player.belt_drill]
+stick = 'right button 9'
+stick_alt = ''
+
+[player.belt_dynamite]
+stick = 'right button 11'
+stick_alt = ''
+
+[player.belt_flags]
+stick = 'right button 10'
+stick_alt = ''
+
+[player.belt_none]
+stick = 'right button 24'
+stick_alt = ''
+
+[player.belt_spray]
+stick = 'right button 8'
+stick_alt = ''
+
+[player.belt_sticks]
+stick = 'right button 19'
+stick_alt = ''
+
+[player.belt_swap]
+stick = 'right button 20'
+stick_alt = ''
+
+[player.camera]
+stick = 'right button 26'
+stick_alt = ''
+
+[player.camera_behind]
+stick = 'left button 26'
+stick_alt = ''
+
+[player.chain_stow]
+stick = 'left button 20'
+stick_alt = ''
+
+[player.controls_card]
+stick = 'left button 16'
+stick_alt = ''
+
+[player.detonate]
+stick = 'right button 18'
+stick_alt = ''
+
+[player.grid]
+stick = 'right button 14'
+stick_alt = ''
+
+[player.hud]
+stick = 'left button 14'
+stick_alt = ''
+
+[player.jack]
+stick = 'left axis 8'
+stick_alt = ''
+
+[player.jobs]
+stick = 'left button 15'
+stick_alt = ''
+
+[player.jump]
+stick = 'left button 31'
+stick_alt = ''
+
+[player.look]
+stick = 'right axes 4 + 5'
+stick_alt = 'right axes 1 + 2'
+
+[player.mark_height]
+stick = 'right button 21 / right button 22'
+stick_alt = ''
+
+[player.menu]
+stick = 'left button 17'
+stick_alt = ''
+
+[player.minimap]
+stick = 'left button 13'
+stick_alt = ''
+
+[player.respawn]
+stick = 'right button 17'
+stick_alt = ''
+
+[player.stick_mode]
+stick = 'right axis 7'
+stick_alt = ''
+
+[player.summon]
+stick = 'left button 22'
+stick_alt = ''
+
+[player.tool]
+stick = 'right button 31'
+stick_alt = ''
+
+[player.use]
+stick = 'left button 25'
+stick_alt = ''
+
+[player.use_next]
+stick = 'left button 19'
+stick_alt = ''
+
+[player.wheel]
+stick = 'right button 25'
+stick_alt = ''
