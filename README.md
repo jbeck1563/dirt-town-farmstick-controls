@@ -41,7 +41,7 @@ Close the game and copy your backup back over `bindings.toml`.
 
 One [AutoHotkey v2](https://www.autohotkey.com/) script does both, only while the game is in front:
 
-- **Camera zoom**: left thumbwheel roll. The game zooms with the mouse wheel only, so the script sends one wheel notch per roll notch, up = wheel up.
+- **Camera zoom** in machines (chase and cab view): left thumbwheel roll. The game zooms with the mouse wheel only, so the script sends one wheel notch per roll notch, up = wheel up. It sends the wheel on foot too; what it does there is untested.
 - **Vehicle switch**, for the Vehicle Switch mod (tested with 1.2.5): right 16 = next vehicle, right 15 = previous. The mod cannot read the sticks, so the script turns the two buttons into F13 and F14.
 
 1. Install AutoHotkey v2.
@@ -54,7 +54,7 @@ To undo: exit the script from its tray icon, delete the shortcut and, if you cha
 
 Tested on Dirt Town build `staging5 d92831bb5c11` (Steam build 27700264). Not every binding has been tried in game. In particular:
 
-- camera zoom on the left thumbwheel
+- left thumbwheel roll: camera zoom in machines, and what the mouse wheel does on foot
 - attachment lever
 - sideways bike lean
 - tiltrotator tilt and turn

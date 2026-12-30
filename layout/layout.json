@@ -1498,6 +1498,7 @@
   },
   "camera zoom": {
    "status": "handled by autohotkey/farmstick-vehicle-switch.ahk; not tried in game yet",
+   "scope": "machines (chase and cab view); the wheel is also sent on foot, effect untested",
    "wheel_up": "left thumbwheel roll up (axis 6 minus; button 32 with the LED orange)",
    "wheel_down": "left thumbwheel roll down (axis 6 plus; button 33 with the LED orange)"
   }

@@ -14,7 +14,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 | Left stick: main stick left/right | Strafe |
 | Left stick: main stick forward/back | Walk |
 | Left stick: left rocker | Trailer jack (up: leg up, down: leg down) |
-| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
+| Left stick: thumbwheel roll | Mouse wheel (on-foot effect untested) |
 | Left stick: button 13 (base front edge: 1st from left) | Minimap zoom |
 | Left stick: button 14 (base front edge: 2nd from left) | Show HUD |
 | Left stick: button 15 (base front edge: 3rd (middle, round)) | Show jobs |
@@ -562,7 +562,7 @@ Pull back to lean back, push sideways to lean sideways.
 
 - Grade stick height on foot is right 21 / 22, the same buttons that raise and lower the hold offset in a machine.
 - The tool belt thumbwheel rolls down for the next tool, like a mouse wheel.
-- Camera zoom is on the left thumbwheel roll, which was free everywhere. The game has no zoom binding, only the mouse wheel, so the AutoHotkey script sends one wheel notch per roll notch (up: wheel up). Not tried in game yet.
+- Camera zoom in machines (chase and cab view) is on the left thumbwheel roll, which was free everywhere. The game has no zoom binding, only the mouse wheel, so the AutoHotkey script sends one wheel notch per roll notch (up: wheel up). Not tried in game yet. The script sends the wheel on foot too; what it does there is untested.
 - Grade stick road / pad is a two-way switch, so it needs no minus.
 - Each tool also has its own right-base button, for picking without the wheel.
 
