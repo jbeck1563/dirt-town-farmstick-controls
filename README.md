@@ -37,20 +37,24 @@ Close the game and copy your backup back over `bindings.toml`.
 
 **Right button 1** picks. This is fixed by the game and is not in `bindings.toml`. Right 3 (close) and right 4 (confirm) are listed by the game but untested.
 
-## Vehicle switch (optional)
+## Camera zoom and vehicle switch (optional)
 
-For the Vehicle Switch mod (tested with 1.2.5): right 16 = next vehicle, right 15 = previous. The mod cannot read the sticks, so an [AutoHotkey v2](https://www.autohotkey.com/) script turns the two buttons into F13 and F14.
+One [AutoHotkey v2](https://www.autohotkey.com/) script does both, only while the game is in front:
+
+- **Camera zoom**: left thumbwheel roll. The game zooms with the mouse wheel only, so the script sends one wheel notch per roll notch, up = wheel up.
+- **Vehicle switch**, for the Vehicle Switch mod (tested with 1.2.5): right 16 = next vehicle, right 15 = previous. The mod cannot read the sticks, so the script turns the two buttons into F13 and F14.
 
 1. Install AutoHotkey v2.
-2. Run [`autohotkey/farmstick-vehicle-switch.ahk`](autohotkey/farmstick-vehicle-switch.ahk). To start it with Windows, put a shortcut to it in `shell:startup`.
-3. With the game closed, back up `<Dirt Town install folder>\mod_configs\vehicle_switch.ini`, then replace its two lines with the ones in [`autohotkey/vehicle_switch.ini.snippet`](autohotkey/vehicle_switch.ini.snippet).
+2. Download and run [`autohotkey/farmstick-vehicle-switch.ahk`](autohotkey/farmstick-vehicle-switch.ahk). To start it with Windows, put a shortcut to it in `shell:startup`. If you already run an older copy, exit it from its tray icon and replace the file.
+3. Vehicle switch only: with the game closed, back up `<Dirt Town install folder>\mod_configs\vehicle_switch.ini`, then replace its two lines with the ones in [`autohotkey/vehicle_switch.ini.snippet`](autohotkey/vehicle_switch.ini.snippet).
 
-To undo: exit the script from its tray icon, delete the shortcut and restore the ini.
+To undo: exit the script from its tray icon, delete the shortcut and, if you changed it, restore the ini.
 
 ## Tested and not tested
 
 Tested on Dirt Town build `staging5 d92831bb5c11` (Steam build 27700264). Not every binding has been tried in game. In particular:
 
+- camera zoom on the left thumbwheel
 - attachment lever
 - sideways bike lean
 - tiltrotator tilt and turn

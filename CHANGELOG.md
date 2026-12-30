@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Left thumbwheel roll: Camera zoom (needs the AutoHotkey script). `farmstick-vehicle-switch.ahk` now also sends one mouse wheel notch per roll notch. Not tried in game yet.
+
 ## 1.0.0 - 2026-12-27
 
 - First version: dual FarmStick bindings, layout notes, stick map, printable guide, optional AutoHotkey vehicle switch.

@@ -14,6 +14,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 | Left stick: main stick left/right | Strafe |
 | Left stick: main stick forward/back | Walk |
 | Left stick: left rocker | Trailer jack (up: leg up, down: leg down) |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 13 (base front edge: 1st from left) | Minimap zoom |
 | Left stick: button 14 (base front edge: 2nd from left) | Show HUD |
 | Left stick: button 15 (base front edge: 3rd (middle, round)) | Show jobs |
@@ -59,6 +60,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 | Left stick: main stick left/right | Steer |
 | Left stick: main stick forward/back | Drive |
 | Left stick: right rocker | Rear hydraulics (up: raise, down: lower) |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -106,6 +108,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 |---|---|
 | Left stick: main stick left/right | Steer |
 | Left stick: main stick forward/back | Drive |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -156,6 +159,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 | Left stick: mini-stick left/right | Travel steer |
 | Left stick: mini-stick up/down | Travel (up: forward, down: reverse) |
 | Left stick: right rocker | Left track (up: forward, down: reverse) |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -203,6 +207,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 |---|---|
 | Left stick: main stick left/right | Steer |
 | Left stick: main stick forward/back | Drive |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -240,6 +245,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 | Left stick: main stick forward/back | Drive |
 | Left stick: right rocker | Rear hydraulics (up: raise, down: lower) |
 | Left stick: left rocker | Winch (up: out, down: in) |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -280,6 +286,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 | Left stick: main stick left/right | Steer |
 | Left stick: main stick forward/back | Drive |
 | Left stick: right rocker | Rear hydraulics (up: raise, down: lower) |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -320,6 +327,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 |---|---|
 | Left stick: main stick left/right | Steer |
 | Left stick: main stick forward/back | Drive |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -354,6 +362,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 |---|---|
 | Left stick: main stick left/right | Steer |
 | Left stick: main stick forward/back | Drive |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -391,6 +400,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 | Left stick: main stick left/right | Steer |
 | Left stick: main stick forward/back | Drive |
 | Left stick: right rocker | Rear hydraulics (up: raise, down: lower) |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -426,6 +436,7 @@ What each control does on each machine, then why it is there. Source data: [`lay
 |---|---|
 | Left stick: main stick left/right | Steer |
 | Left stick: main stick forward/back | Drive |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
 | Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
 | Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
 | Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
@@ -551,6 +562,7 @@ Pull back to lean back, push sideways to lean sideways.
 
 - Grade stick height on foot is right 21 / 22, the same buttons that raise and lower the hold offset in a machine.
 - The tool belt thumbwheel rolls down for the next tool, like a mouse wheel.
+- Camera zoom is on the left thumbwheel roll, which was free everywhere. The game has no zoom binding, only the mouse wheel, so the AutoHotkey script sends one wheel notch per roll notch (up: wheel up). Not tried in game yet.
 - Grade stick road / pad is a two-way switch, so it needs no minus.
 - Each tool also has its own right-base button, for picking without the wheel.
 
