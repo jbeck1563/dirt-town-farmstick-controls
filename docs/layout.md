@@ -237,6 +237,35 @@ What each control does on each machine, then why it is there. Source data: [`lay
 | Right stick: button 25 (thumbwheel press) | Action wheel |
 | Right stick: button 26 (mini-stick press) | Change view |
 
+### Maz haulers (mod)
+
+Maz Haulers by MazCore68, Steam workshop item 3855276851, mod version 45: L30D, L40D, L50D, L50+, L60D, L60+ and the sideboard versions. Same buttons on all ten. **Not tested in game.**
+
+| Control | Does |
+|---|---|
+| Left stick: main stick left/right | Steer |
+| Left stick: main stick forward/back | Drive |
+| Left stick: right rocker | Rear hydraulics (up: raise, down: lower) |
+| Left stick: thumbwheel roll | Camera zoom (needs the AutoHotkey script) |
+| Left stick: button 1 (base, left of grip: back row, outer) | Speed range 1 |
+| Left stick: button 2 (base, left of grip: front row, outer) | Speed range 4 |
+| Left stick: button 3 (base, left of grip: back row, middle) | Speed range 2 |
+| Left stick: button 5 (base, left of grip: back row, closest to grip) | Speed range 3 |
+| Left stick: button 8 (base, right of grip: front row, closest to grip) | Load lights on / off |
+| Left stick: button 12 (base, right of grip: front row, outer) | Backup and bed alarms on / off |
+| Left stick: button 18 (base front edge: 5th (right end)) | Parking brake |
+| Left stick: button 20 (thumb top middle) | Hitch |
+| Left stick: button 22 (thumb bottom right) | Horn |
+| Left stick: button 23 (thumb bottom middle) | Speed range menu |
+| Left stick: button 24 (thumb bottom left) | Warning light |
+| Left stick: button 31 (trigger (front of grip, below MODE)) | Brake / handbrake |
+| Right stick: main stick forward/back | Bed (forward: lower, back: raise) |
+| Right stick: mini-stick left/right | Camera (turn) |
+| Right stick: mini-stick up/down | Camera (tilt) |
+| Right stick: button 19 (thumb top left) | Auto dump |
+
+The buttons that work everywhere (menu, HUD, camera view, use, respawn) are the same as on the Hauler. These trucks have four speed ranges. The mod has no control for the retarder: it works by itself downhill with the pedals up.
+
 ### Pickup truck
 
 | Control | Does |
@@ -522,6 +551,21 @@ Tailgate lock, tipping trailer and hooklift arm lock get buttons, in the row tha
 - **Rear hyd. fully up / down** `left button 10`: Not on the sticks before.
 - **Arm lock (hooklift)** `left button 12`: Not on the sticks before.
 
+### Maz haulers get their own rows
+
+A mod machine reads its own control list, not the `machines.*` rows. In `bindings.toml` those are `[mod.<machine>.<control>]` rows, one set per machine, and `[mod_orbit.<machine>]` for the camera. Without them the haulers used the mod's own defaults. Trade-off: Load lights, alarms and parking brake are base buttons, so you look down to press them.
+
+- **Brake / handbrake** `left button 31`: The mod's default is left button 2, which is also Speed range 4, so the trigger did nothing and range 4 also braked.
+- **Hitch** `left button 20`: No stick button by default; same button as on every machine.
+- **Rear hydraulics** `-left axis 7`: No stick axis by default; same rocker as on the trucks.
+- **Auto dump** `right button 19`: Keyboard only by default; next to the stick that works the bed. It is Hold grade on machines with a blade or bucket.
+- **Load lights** `left button 8`: Keyboard only by default; the truck extras row. These haulers have no tailgate lock.
+- **Backup and bed alarms** `left button 12`: Not on any device by default; the truck extras row.
+- **Parking brake** `left button 18`: Not on any device by default; these haulers have no lift axle.
+- **Camera** `right axes 4 + 5`: The game keeps the camera of each mod machine apart, so it is set here too.
+
+Drive (`throttle`), Steer (`steer`) and Bed (`tip`) already match this layout by default, so they have no row.
+
 ### On foot: the tool is in the right hand, legs are the left
 
 Grade sticks get real controls: 21 and 22 are height up and down, the right rocker is road / pad, button 20 swaps the group. Nothing on foot uses the wheel buttons 1, 3 and 4 any more. Trade-off: Almost everything on foot moves off its default button.
@@ -589,4 +633,5 @@ A minus in a binding is not an inverted control: the sticks report left, forward
 | Thumb / breaker (`excavator.thumb`) | `-right axis 7` | Up is the rocker's minus side; it makes push up = grip, the game's own "push to close" |
 | Gripper (`excavator.gripper`) | `-right axis 7` | Up is the rocker's minus side; it makes push up = close |
 | Rear hydraulics (`machines.outlet`) | `-left axis 7` | Up is the rocker's minus side; it makes up = raise |
+| Rear hydraulics (`mod.<machine>.outlet`) | `-left axis 7` | Up is the rocker's minus side; it makes up = raise |
 | Attachment lever (`machines.slew`) | `-right axis 8` | Matches the game's own gamepad, where d-pad up is the plus side |

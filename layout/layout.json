@@ -1503,6 +1503,91 @@
    "wheel_down": "left thumbwheel roll down (axis 6 plus; button 33 with the LED orange)"
   }
  },
+ "maz_haulers": {
+  "mod": "Maz Haulers",
+  "workshop_item": "3855276851",
+  "mod_version": 45,
+  "tested": false,
+  "machines": [
+   "hauler_l30d",
+   "hauler_l40d",
+   "hauler_l50d",
+   "hauler_l50d_boards",
+   "hauler_l50p",
+   "hauler_l50p_boards",
+   "hauler_l60d",
+   "hauler_l60d_boards",
+   "hauler_l60p",
+   "hauler_l60p_boards"
+  ],
+  "note": "Each control below is one [mod.<machine>.<control>] row per machine in bindings.toml. The camera is one [mod_orbit.<machine>] row per machine.",
+  "controls": {
+   "attach": {
+    "label": "Hitch",
+    "kind": "press",
+    "stick": "left button 20",
+    "mod_default": "",
+    "why": "No stick button by default. Same button as Hitch on every machine."
+   },
+   "auto_dump": {
+    "label": "Auto dump",
+    "kind": "press",
+    "stick": "right button 19",
+    "mod_default": "",
+    "why": "No stick button by default. On the right grip, beside the stick that works the bed."
+   },
+   "brake": {
+    "label": "Brake / handbrake",
+    "kind": "hold",
+    "stick": "left button 31",
+    "mod_default": "left button 2",
+    "why": "The mod's own default is the Speed range 4 button, so the trigger did nothing and range 4 also braked."
+   },
+   "load_lights": {
+    "label": "Load lights",
+    "kind": "press",
+    "stick": "left button 8",
+    "mod_default": "",
+    "why": "No stick button by default. Base row with the other truck extras; the Maz haulers have no tailgate lock."
+   },
+   "outlet": {
+    "label": "Rear hydraulics",
+    "kind": "axis",
+    "stick": "-left axis 7",
+    "mod_default": "",
+    "why": "No stick axis by default. Same rocker as Rear hydraulics on the trucks; up = raise."
+   },
+   "park": {
+    "label": "Parking brake",
+    "kind": "hold",
+    "stick": "left button 18",
+    "mod_default": "",
+    "why": "No key, pad or stick binding at all by default. Lift axle button; the Maz haulers have no lift axle."
+   },
+   "quiet_alarms": {
+    "label": "Backup and bed alarms on / off",
+    "kind": "press",
+    "stick": "left button 12",
+    "mod_default": "",
+    "why": "No key, pad or stick binding at all by default. Base row with the other truck extras; the Maz haulers have no arm lock."
+   }
+  },
+  "camera": {
+   "label": "Camera",
+   "stick": "right axes 4 + 5"
+  },
+  "left_at_mod_default": {
+   "throttle": "-left y",
+   "steer": "-left x",
+   "tip": "right y"
+  },
+  "range_buttons": {
+   "left button 1": 1,
+   "left button 3": 2,
+   "left button 5": 3,
+   "left button 2": 4
+  }
+ },
  "grader_mod_sketch": {
   "status": "proposed",
   "installed": false,
