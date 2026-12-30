@@ -266,6 +266,326 @@ stick_alt = ''
 stick = 'left axis 8'
 stick_alt = ''
 
+[mod.hauler_l30d.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l30d.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l30d.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l30d.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l30d.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l30d.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l30d.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l40d.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l40d.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l40d.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l40d.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l40d.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l40d.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l40d.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l50d.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l50d.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l50d.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l50d.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l50d.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l50d.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l50d.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l50d_boards.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l50d_boards.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l50d_boards.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l50d_boards.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l50d_boards.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l50d_boards.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l50d_boards.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l50p.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l50p.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l50p.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l50p.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l50p.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l50p.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l50p.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l50p_boards.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l50p_boards.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l50p_boards.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l50p_boards.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l50p_boards.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l50p_boards.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l50p_boards.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l60d.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l60d.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l60d.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l60d.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l60d.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l60d.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l60d.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l60d_boards.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l60d_boards.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l60d_boards.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l60d_boards.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l60d_boards.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l60d_boards.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l60d_boards.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l60p.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l60p.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l60p.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l60p.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l60p.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l60p.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l60p.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod.hauler_l60p_boards.attach]
+stick = 'left button 20'
+stick_alt = ''
+
+[mod.hauler_l60p_boards.auto_dump]
+stick = 'right button 19'
+stick_alt = ''
+
+[mod.hauler_l60p_boards.brake]
+stick = 'left button 31'
+stick_alt = ''
+
+[mod.hauler_l60p_boards.load_lights]
+stick = 'left button 8'
+stick_alt = ''
+
+[mod.hauler_l60p_boards.outlet]
+stick = '-left axis 7'
+stick_alt = ''
+
+[mod.hauler_l60p_boards.park]
+stick = 'left button 18'
+stick_alt = ''
+
+[mod.hauler_l60p_boards.quiet_alarms]
+stick = 'left button 12'
+stick_alt = ''
+
+[mod_orbit.hauler_l30d]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l40d]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l50d]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l50d_boards]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l50p]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l50p_boards]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l60d]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l60d_boards]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l60p]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
+[mod_orbit.hauler_l60p_boards]
+stick = 'right axes 4 + 5'
+stick_alt = ''
+
 [mounts.drive]
 stick = '-left y'
 stick_alt = ''

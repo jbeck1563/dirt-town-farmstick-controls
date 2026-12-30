@@ -54,7 +54,8 @@ Tested on Dirt Town build `staging5 d92831bb5c11` (Steam build 27700264). Not ev
 - attachment lever
 - sideways bike lean
 - tiltrotator tilt and turn
-- **mod machines**: they bring their own control lists and ignore these bindings, so bind them on the Controls screen
+- the [Maz Haulers](docs/layout.md#maz-haulers-mod) mod trucks (workshop item 3855276851): bound here, but not tried in game
+- **other mod machines**: they bring their own control lists and ignore these bindings, so bind them on the Controls screen
 
 If an axis feels backwards, please report it.
 
