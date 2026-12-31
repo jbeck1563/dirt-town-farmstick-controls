@@ -2,9 +2,11 @@
 
 A layout for [Dirt Town](https://store.steampowered.com/app/5275590/) on **two** Thrustmaster SimTask FarmStick joysticks: left hand drives, right hand works the attachment.
 
-[![Layout guide](guide/FarmStick-layout-guide.png)](guide/FarmStick-layout-guide.pdf)
+[![Layout guide, page 1: machines and on foot](guide/FarmStick-layout-guide.png)](guide/FarmStick-layout-guide.pdf)
 
-- [Printable one-page guide (PDF)](guide/FarmStick-layout-guide.pdf), [HTML source](guide/FarmStick-layout-guide.html)
+[![Layout guide, page 2: excavator](guide/FarmStick-layout-guide-excavator.png)](guide/FarmStick-layout-guide.pdf)
+
+- [Printable two-page guide (PDF)](guide/FarmStick-layout-guide.pdf) (page 2 is the excavator), [HTML source](guide/FarmStick-layout-guide.html)
 - [What each control does, and why](docs/layout.md)
 - [Stick map](docs/stick-map.md): physical control to button / axis
 - [`bindings/bindings.toml`](bindings/bindings.toml): the file to install
